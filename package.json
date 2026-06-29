@@ -1,0 +1,40 @@
+{
+  "name": "ai-pin-market-analysis",
+  "version": "0.1.0",
+  "description": "x402-paid Market/Trading Analysis endpoint for AI Pin (ai-pin.io), discoverable on the x402 Bazaar / agentic.market.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "start": "node dist/src/server.js",
+    "build": "tsc -p tsconfig.json",
+    "test:indicators": "tsx scripts/test-indicators.ts",
+    "test:market-data": "tsx scripts/test-market-data.ts",
+    "test:analysis": "tsx scripts/test-analysis.ts",
+    "test:live": "tsx scripts/test-live-market.ts",
+    "test:all": "tsx scripts/test-comprehensive.ts",
+    "test:priority": "tsx scripts/test-priority.ts",
+    "test": "npm run test:indicators && npm run test:market-data && npm run test:analysis",
+    "test:client": "tsx scripts/test-client.ts"
+  },
+  "dependencies": {
+    "@x402/core": "latest",
+    "@x402/evm": "latest",
+    "@x402/express": "latest",
+    "@x402/extensions": "latest",
+    "@x402/fetch": "latest",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "viem": "latest"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.0.0",
+    "ajv": "^8.20.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
